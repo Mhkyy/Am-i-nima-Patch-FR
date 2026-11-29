@@ -1,0 +1,5 @@
+*.unity3d
+*.assets
+*.bundle
+*.backup_vf
+__pycache__/
