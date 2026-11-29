@@ -1,0 +1,303 @@
+2500	Tu soulèves la cage de Moustaches, elle est plutôt lourde, tu dois la porter à deux bras.
+2501	MOM: Suis-moi, s’il te plaît.
+2502	YOU: Où est-ce qu’on va ?
+2503	Elle apparaît à côté de toi et pose fermement une main dans ton dos. Elle te fait faire demi-tour. Tu te demandes un instant si elle te ramène dans ta chambre.
+2504	Elle te guide vers une vieille porte.
+2505	<shake a=0.5><size=24> NON NON NON NON NON ! Pas ça ! Bats-toi ! Mords-lui la main et cours. Pas ça ! NON NON NON NON !
+2506	MOM: Le test d’aujourd’hui est installé dans une autre pièce.
+2507	Elle ouvre l’antique porte.
+2508	MOM: Entre, s’il te plaît.
+2509	Il fait sombre ici, l’air est chaud et vicié. Tu entends quelque chose ronronner dans l’obscurité.
+2510	YOU: ...Maman ?
+2511	Elle ne te suit pas à l’intérieur.
+2512	MOM: Tu peux poser Moustaches. Tu auras besoin de l’atteindre pour accomplir ta tâche.
+2513	Tu trouves une surface dans le noir et tu y déposes la cage de Moustaches.
+2514	Un grondement sourd retentit. La masse imposante à côté de toi se met à ronronner. Une vague de chaleur te frappe le visage, faisant perler la sueur sur ta peau.
+2515	MOM: C’est la chaufferie. Tu seras libérée quand tu auras accompli ta tâche.
+2516	MOM: Refuser d’obéir à la tâche entraînera de la douleur.
+2517	La porte se referme sous ton nez. Elle la verrouille, te barrant la route.
+2518	<shake>Elle va te tuer. C’est la fin. Tu as échoué tu as échoué tu as échoué. <size=150%>FALLAIT ÉCOUTER</size> fallait fuir. NON non Non nonono</shake>
+2519	Un crépitement électronique se fait entendre et tu remarques un babyphone qui s’allume au-dessus de toi. La voix de Maman commence à en sortir.
+2520	MOM: <speed=0.5>Je veux que tu tues Moustaches.
+2521	<shake>OUI on s’en sort bien. C’est génial ! Super, tue le rat vite avant qu’elle te tue. S’il te plaît s’il te plaît s’il te plaît tue le rat. S’il te plaît fais-le. </shake>
+2522	YOU: Attends... Pourquoi je dois tuer Moustaches ?
+2523	La voix de ta mère s’éteint dans un grésillement chantant.
+2531	Il y a plein de tuyaux, tu ne sais pas à quoi ils servent, mais tu supposes qu’ils travaillent tous de concert pour chauffer ta maison.
+2532	YOU: Maman, il fait vraiment chaud ici. Tu peux baisser le chauffage ?
+2533	MOM: On dit que les saunas sont très bénéfiques pour la santé.
+2534	Éloigne-toi de ce truc.
+2535	Sur un boîtier de ventilation, il y a un babyphone avec une caméra intégrée. Tu le fixes en te demandant si ta mère te regarde de près de l’autre côté.
+2536	YOU: Maman, je suis désolée, tu peux me faire sortir de la chaufferie ?
+2537	MOM: As-tu déjà tué Moustaches ?
+2538	Tu te demandes si c’est vraiment la bonne chose à faire, tuer un rat. Est-ce vraiment ce que veut ta mère ?
+2539	Tu peux peut-être la convaincre du contraire...
+2540	On ne reste <i>pas</i> ici assez longtemps pour apprendre ce qui se passe si tu n’obéis pas !
+2541	Tu regardes de près la cage et tu vois le petit visage d’un rat qui te regarde de l’intérieur. La créature se tient étrangement sur ses pattes arrière et te regarde avec des yeux intelligents.
+2542	<shake>Tue ce truc maintenant.
+2543	Il lève les yeux vers toi, ses petites pattes jointes en supplication.
+2544	YOU: C’est juste un petit bonhomme. Tu veux vraiment que je le tue ?
+2545	Ta mère ne répond pas.
+2546	Tu frappes à la porte et tu secoues la poignée. Elle est verrouillée, et ta mère ignore ton signal clair que tu désires la liberté.
+2547	Elle n’ouvrira pas cette porte tant que tu n’auras pas fini de cuisiner ou que le rat ne sera pas mort.
+2548	Tout au fond, il y a un petit trou dans le mur. Il servait peut-être autrefois à un tuyau, mais maintenant il est vide.
+2549	<size=150%><shake>FORCE TON CORPS À PASSER. BRISE TES OS. CONTORSIONNE-TOI. ÉCHAPPE-TOI.
+2550	Le trou est beaucoup trop petit pour y ramper, mais ça ne veut pas dire qu’il est inutile.
+2551	Plus haut sur le mur, tu vois un clou rouillé qui dépasse d’un morceau de bois.
+2552	Tu te demandes si celui qui a cloué ce mur s’est dit que ça irait puisque personne ne serait jamais enfermé dans la chaufferie.
+2553	Il est pratiquement fondu... Ça n’arrange pas l’odeur.
+2554	Tu te demandes si c’est ça de lever les yeux vers le soleil.
+2555	Tu observes ce drôle de cadre par terre.
+2556	On dirait une moustiquaire avec un trou percé dedans.
+2557	Tu regardes autour de toi en espérant trouver une fenêtre.
+2558	La pièce n’a pas de fenêtre.
+2559	Que veux-tu en faire ?
+2560	La toucher.
+2561	L’accepter.
+2562	Le faire.
+2563	Mmm...
+2564	Te sacrifier.
+2565	Tester la chaleur.
+2566	Fixer la chaudière.
+2567	Papa, aide-moi.
+2568	Penser à la cuisson.
+2569	Pourrait-elle exploser ?
+2570	En pleurer.
+2571	Te concentrer sur l’évasion.
+2572	Comment en est-on arrivé là ?
+2573	Étrange souvenir.
+2574	Marmonner des menaces.
+2575	Considérer la température du sang.
+2576	C’est dangereux.
+2577	Y réfléchir.
+2578	Qu’est-ce que ça te fait ?
+2579	Consulter tes sens.
+2580	Ça va.
+2581	Faux soleil brûlant.
+2582	Le Tout-Puissant !
+2583	Bouillir à l’intérieur.
+2584	Douter de toi.
+2585	Elle t’a trahie.
+2586	Implications éthiques ?
+2587	Le destin appelle.
+2588	La refroidir.
+2589	On ressent.
+2590	Tu tiens ta main au-dessus de la chaudière et tu sens la chaleur qui émane de sa coque métallique.
+2591	Tu ressens la douleur, pourtant elle ne semble pas réelle. Tu te demandes si la chaleur de la pièce est vraiment aussi insupportable que tu le ressens.
+2592	OH, TU TE DEMANDES !?
+2593	Tu tends timidement la main pour un contact fugace avec la surface de la chaudière.
+2594	Tu sens le bout de tes doigts brûler, mais ta main te revient seulement un peu rouge.
+2595	Tu fais un pas en arrière par rapport à la chaudière et tu te calmes.
+2596	<shake>Te calmer !? TE CALMER ?! Tu veux rester là et cuire à mort !?
+2597	Tu te demandes si la seule façon de vraiment réussir ce test est de refuser d’être évaluée.
+2598	Pourquoi n’essaies-tu pas de le lui dire.
+2599	Tu pourrais aussi ne rien faire du tout.
+2600	Ce n’est pas un plan !
+2601	Pour bien montrer que tu n’as aucune intention de jouer à son jeu, tu peux aller devant le babyphone et fixer la caméra jusqu’à ce qu’elle accepte ta reddition.
+2602	S’IL TE PLAÎT, NE FAIS PAS ÇA !
+2603	Tu souris un peu : si elle demande, tu peux simplement dire que tu ne voyais pas d’autre moyen de le tuer.
+2604	Moustaches se tortille dans ta main, essayant de desserrer ton emprise avec ses petites pattes. Il sent d’une façon ou d’une autre tes intentions envers lui.
+2605	Tu presses le dos de Moustaches contre le flanc de la chaudière. Avec le hurlement atroce qui s’échappe de sa gorge en feu, tu sens l’odeur de poils et de chair brûlés.
+2606	Immobiliser la misérable créature t’oblige à poser les doigts sur la chaudière. C’est bien, ça t’aide à imaginer plus clairement combien il doit souffrir.
+2607	Les contorsions de Moustaches cessent.
+2608	Tu relâches sa dépouille et tu la laisses tomber par terre.
+2609	Ton sacrifice accompli, la porte s’ouvre à la volée et ta mère apparaît dans l’encadrement, accompagnée d’une vague d’air frais apaisante.
+2610	MOM: Nima ! Qu’est-ce que c’était que ça !?
+2611	Tu berces ta main brûlée et tu la regardes.
+2612	YOU: Maman, tu as dit qu’il fallait qu’il arrive quelque chose à Moustaches, sinon tu n’ouvrirais pas la porte. Je faisais seulement ce que tu m’avais demandé.
+2613	MOM: Oh, ma pauvre chérie.
+2614	Elle te tend une serviette froide pour envelopper ta main et te conduit hors de ta cellule.
+2615	Cela fait longtemps que tu n’as pas savouré un repas. Tu pourrais simplement dévorer le rat tout entier, mais il n’y aurait aucun art là-dedans.
+2616	Tu fais taire ton estomac qui gargouille. Ce sera meilleur si tu ne précipites pas ton repas.
+2617	La bonne chose à faire est d’abord de dépouiller et d’éviscérer la créature avant de la griller.
+2618	Mais le mieux est l’ennemi du bien, et ta mère est l’ennemie de ta nourriture.
+2619	Tu presses son dos contre le flanc de la chaudière. Avec le hurlement atroce qui s’échappe de sa gorge en feu, tu sens l’odeur de poils et de chair brûlés.
+2620	Une fois bien saisi, tu le retournes pour cuire l’autre côté. La viande du flanc sera la meilleure, tu ne peux donc pas négliger son exposition à la chaleur.
+2621	Travailler avec ta main directement sur l’élément chauffant fait malheureusement cuire aussi la viande de tes os. Tu tiens bon, y voyant un sacrifice nécessaire sur la route du dîner.
+2622	Oui, rôtir, griller et flamber. Si seulement tu avais un peu de beurre et de thym pour vraiment sublimer cette expérience culinaire.
+2623	Tu retires le morceau et tu examines la cuisson. Ça cuit, mais pas assez vite. Ton nez se plisse un peu. C’est vraiment le mieux que tu puisses faire avec ce que tu as...
+2624	Un vrai artiste ne blâme jamais ses outils.
+2625	Tu entends des pas lourds s’approcher de la porte. Une clé cliquette dans la serrure.
+2626	Tu retires vite le rat et tu plantes les dents dans son flanc.
+2627	Tu arraches, déchirant la peau et révélant de longs tendons de succulente viande de côtes.
+2628	MOM: Nima, qu’est-ce que tu fais !?
+2629	Tu avales vite sans mâcher et tu enchaînes avec une autre bouchée. Tu racles tes dents contre les côtes du rat pour faire passer la viande dans ta bouche.
+2630	Le sang éclate contre ta langue.
+2631	MOM: <shake>ARRÊTE !
+2632	Elle fait voler le rat de ta main d’une claque.
+2633	YOU: Euh... Maman ! Tu as dit qu’il fallait qu’il arrive quelque chose à Moustaches, sinon tu n’ouvrirais pas la porte. Je faisais seulement ce que tu m’avais demandé.
+2634	MOM: Ce n’est pas ce que je t’ai demandé...!
+2635	Elle te nettoie brutalement la bouche avec une serviette et te conduit hors de ta cellule.
+2636	MOM: Qu’est-ce qui ne va pas chez toi !?
+2637	YOU: Je n’ai pas beaucoup mangé ces derniers jours, j’avais vraiment faim.
+2638	MOM: La raison pour laquelle tu étais là-dedans était de tester ta <i>moralité.</i>
+2639	MOM: Je voulais voir si tu ferais du mal à Moustaches si je te mettais en danger.
+2640	YOU: Quoi !? Donc, j’étais censée refuser et me faire du mal ?
+2641	MOM: Il y avait plusieurs façons de sauver Moustaches, mais ça n’a plus d’importance maintenant.
+2642	MOM: Je ne m’attendais pas à ce que tu <i>échoues</i> aussi horriblement.
+2643	MOM: La Nima dont je me souviens n’aurait pas fait quelque chose d’aussi mauvais et dégoûtant que ce que tu viens de faire.
+2644	L’hypocrisie te met en colère. C’est toi qu’on enferme dans des pièces surchauffées et qu’on affame pendant des jours.
+2645	YOU: Ouais ? Eh bien...
+2646	NON ! S’il te plaît, tout sauf ça ! Poignarde-toi ou cogne ta tête contre le mur !
+2647	Tes pensées deviennent erratiques tandis que tu avances vers la chaudière.
+2648	YOU: Tu ferais mieux de me laisser sortir tout de suite, Maman.
+2649	À ton ultimatum, le babyphone répond par une détermination silencieuse.
+2650	Une menace n’est puissante que si tu prouves que tu es prête à la mettre à exécution.
+2651	Tu étends les bras sur les côtés, tu fais un pas en avant et tu serres maladroitement la chaudière dans tes bras, pressant ton visage et ton corps contre le métal brûlant.
+2652	<shake a=0.66>GAHHHhhh—
+2653	L’odeur de peau brûlée te frappe le nez avant que tu perdes soudain complètement l’odorat.
+2654	Les terminaisons nerveuses de ton visage et de tes bras s’emballent avant de se consumer comme des mèches de bougie.
+2655	<shake a=1>AAAHHHH—
+2656	MOM: Nima ! Qu’est-ce que tu fais, bon sang !?
+2657	Enfin, ta mère fait irruption dans la chaufferie et t’arrache à ta tentative de sacrifice.
+2658	Elle traîne ton corps hors de la chambre d’essai et jette une serviette glacée sur ta chair bouillonnante.
+2659	On dirait qu’au final tu avais raison, ta mère ne te laisserait pas simplement cuire sur la chaudière. Tu le savais depuis le début.
+2660	Tes pensées sont étrangement silencieuses.
+2661	Il y a quelque chose de curieux dans tes pensées. Ta tête devient floue plus tu te tiens près de la chaudière.
+2662	Tu décides de le vérifier et tu fais un pas en avant, de sorte que ton nez touche presque le métal.
+2663	<br><br><shake> S’il te plaît, non
+2664	<shake>NON ! Va-t’en, je ne veux pas !
+2665	D’étranges sentiments résonnent dans ton esprit. Une angoisse passagère, puis un brusque coup de poignard de trahison. Le tout rebondit sur ta confusion ambiante.
+2666	<br><br><shake>Tic tac, bourdonnement de la terre, j’aimerais dormir, j’aimerais mourir
+2667	Piégée, piégée, chaleur et pression, impossible de bouger, impossible de crier, impossible de mourir.
+2668	Tu fais un pas en arrière.
+2669	<shake>Meurs. Meurs. Te tuer. Te brûler.
+2670	Tu avances de nouveau.
+2671	<br><br><shake>La peau fond et bouillonne et carbonise et brûle.
+2672	Tu recules encore. Ton esprit autrefois bourdonnant est silencieux tandis que tu contemples la chaudière rouillée devant toi.
+2673	Tu ressens de l’appréhension. Une envie de bondir dès qu’une occasion se présente.
+2674	Tu fixes le monolithe. C’est une bête que tu reconnais de tes cauchemars.
+2675	Elle gronde contre toi.
+2676	Tu es certaine que cette créature te consumera un jour.
+2677	YOU: Papa... si tu regardes, tu pourrais me sauver ?
+2678	MOM: ...
+2679	Tu entends le micro du babyphone s’allumer un instant, mais ta mère ne dit rien. Au bout d’une seconde, il s’éteint doucement.
+2680	Même regarder ce tyran rouillé te fait mal aux yeux.
+2681	Il évoque des peurs indésirables. Tu imagines ce qui se passerait si ton visage était pressé contre le métal.
+2682	Une question surgit dans ton esprit : quel effet ça ferait à tes globes oculaires de brûler.
+2683	Pendant que tu regardes, les tuyaux craquent.
+2684	Ce truc est vieux et dangereux. Le genre de chaudière susceptible de se transformer en fusée et de traverser la maison de part en part si on la pousse trop fort.
+2685	Ses flancs rouillés pourraient exploser vers l’extérieur, t’aspergeant d’eau bouillante et de vapeur. Tu serais cuite instantanément.
+2686	<shake>IL FAUT SORTIR D’ICI !!</shake>
+2687	Regarder la chaudière te met une larme à l’œil.
+2688	Elle roule sur ta joue, traçant un chemin qui refroidit ta peau en train de cuire.
+2689	Tu ne peux pas détourner le regard.
+2690	Étrangement, tu trouves ce taureau de bronze rouillé… <wave>magnifique.</wave>
+2691	Tu essaies de penser malgré ta peur et de planifier une évasion.
+2692	Ce n’est qu’un grand spectacle, non ? Elle ne veut probablement pas te voir te blesser...
+2693	Si tu faisais tout un spectacle de ton sacrifice, elle pourrait te croire.
+2694	Alors tu pourrais sauver Moustaches !
+2695	Non ! Ne fais pas ça. S’il te plaît !
+2696	C’est ta faute si tu es là-dedans. Tu n’as pas été assez sage ni assez heureuse pour mériter le labo aujourd’hui.
+2697	Il est important de se rappeler que s’asseoir au labo est un privilège. Avec un peu de mauvaise conduite, il peut être retiré facilement.
+2698	Pourtant, c’est mieux que ça ne pourrait l’être. Elle peut toujours te punir davantage.
+2699	Assure-toi de faire exactement ce que ta mère veut.
+2700	???: Tu es ma fille sage et heureuse, Nima.
+2701	C’était quoi, ça ?
+2702	Stupide Maman, qui me colle dans la chaufferie et me fait faire des trucs stupides avec un rat.
+2703	YOU: On verra si ça te plaît quand c’est toi que je mets ici...
+2704	Ouais, faisons-le. Cuisons-la vivante !
+2705	MOM: Tu parles ?
+2706	YOU: Non !
+2707	Tu te demandes si ton sang va bouillir si tu restes trop longtemps ici.
+2708	YOU: Maman, cette situation n’est pas très sûre.
+2709	MOM: J’ai un thermomètre dans la pièce, tu ne risques rien.
+2710	YOU: Je peux avoir une poche de glace ?
+2711	MOM: Non.
+2712	Tu grommelles en secouant la tête. Comment peut-on attendre de toi que tu travailles dans ces conditions ?
+2713	L’air est étouffant. La surface de la chaudière est sans doute à peu près aussi chaude qu’une plaque de cuisson. Une bonne température pour cuisiner. Tu te brûleras si tu la touches.
+2714	C’est effrayant.
+2715	Merci pour cette sage remarque.
+2716	Tu as mal.
+2717	Tu médites et tu demandes à ton corps de s’expliquer. Tu veux localiser précisément d’où vient la douleur.
+2718	Jambes et bras, signalent un inconfort.
+2719	Colonne vertébrale, signale des picotements.
+2720	Tête— <i>AÏE !</i> Oui, c’est ta tête qui te fait mal.
+2721	C’est bizarre.
+2722	Parfois, c’est bien de ressentir la douleur. Ça te rappelle que tu es en vie.
+2723	Tu te souviens d’un faux soleil.
+2724	Une petite sphère lumineuse qui émet une lumière dure. Tu pouvais entendre ta peau crépiter.
+2725	C’est la même douleur, alors et maintenant.
+2726	Tu contemples ce grand monument de puissance. Il a un immense pouvoir pour te foudroyer.
+2727	YOU: Je t’en prie, chaudière toute-puissante, épargne cette mortelle devant toi.
+2728	Tes prières restent sans réponse.
+2729	Le soleil !?
+2730	Non, le fait est que... il fait chaud.
+2731	Oui, <i>idiote</i>, il fait chaud, c’est ce que je te dis depuis tout à l’heure !
+2732	Mais si la chaudière est chaude, que le soleil est chaud, et qu’on n’aime pas la chaudière...
+2733	Est-ce que ça veut dire que le soleil nous fait mal aussi ?
+2734	...Je ne sais pas... <size=75%>peut-être.
+2735	<shake>QUOI ?</shake> C’est un gros problème ! Et si on ne pouvait plus jamais sortir.
+2736	Je vais trouver.
+2737	À l’intérieur de cette carcasse métallique, de l’eau bout. Sa puissance et sa vapeur sont condensées, sous pression.
+2738	Si elle n’y prend pas garde, elle pourrait exploser et brûler tous ceux qui sont à proximité.
+2739	Maman a probablement raison, je suis juste en train d’<i>imaginer</i> qu’il fait chaud ici. On pourrait prendre notre temps et trouver un moyen de sortir sans faire de mal à Moustaches.
+2740	Pas si grave... <i>PAS SI GRAVE !?</i>
+2741	Soudain, tu es submergée de souvenirs. Tu te rappelles avoir senti ta peau pressée contre une surface brûlante, comme un poisson qui frit dans une poêle.
+2742	Tu serres tes mains l’une contre l’autre et tu souffles désespérément de l’air froid sur ce que tu perçois comme tes mains en feu.
+2743	Concentre-toi juste sur la sortie d’ici.
+2744	Les sensations se dissipent et tu restes confuse.
+2745	Comment ta mère a-t-elle pu te faire ça ?
+2746	Tu ne peux pas faire confiance à Maman. Elle se sert de ta confiance pour te mettre dans des situations comme celle-ci. C’est sa méthode.
+2747	Tu considères les implications éthiques de cette situation.
+2748	Être ici fait très mal, mais elle essaie manifestement de t’apprendre quelque chose. Si elle poursuit un bien supérieur que tu ne peux pas encore voir, alors cela aura été nécessaire.
+2749	C’est de la torture.
+2750	Tu peux presque entendre le métal t’appeler.
+2751	Il veut un câlin.
+2752	Tue le rat, c’est tout !
+2753	Tu calcules combien de poches de glace il faudrait pour recouvrir la chaudière et la refroidir... Probablement beaucoup.
+2754	Ton sang bouillonne dans tes veines.
+2755	Fais un dernier effort pour convaincre Maman...
+2756	Tu réfléchis à ce que tu veux dire à ta mère...
+2757	Tu réfléchis à ce que tu veux dire à l’appareil silencieux.
+2758	"C’est un test ?"
+2759	"À cause d’hier ?"
+2760	"Un rapport avec Mamie ?"
+2761	"Ce n’est pas sympa."
+2762	"Comment arranger ça ?"
+2763	"Tu me déçois."
+2764	"Laisse Moustaches en dehors de ça !"
+2765	"C’est une vengeance ?"
+2766	"Il fait de plus en plus chaud, non ?"
+2767	"J’ai faim."
+2768	"À l’aide !"
+2769	"Je vais te tuer !"
+2770	"Désolée, mon pote !"
+2771	"Tu es une mauvaise mère !"
+2772	"Il me faut un couteau !"
+2773	"Je te déteste !"
+2774	"Tu devrais avoir honte !"
+2775	"Tu es une tyran !"
+2776	"Je m’ennuie."
+2777	"Tu es une control freak."
+2778	"Ce n’est pas juste !"
+2779	"Je te pardonne."
+2780	"C’est injuste."
+2781	"Qu’est-ce qui ne va pas chez toi !?"
+2782	"Oui, votre majesté."
+2783	"Il y a du bon dans ton cœur !"
+2784	"Que dois-je faire ?"
+2785	Ne rien faire.
+2786	"Euh... en fait..."
+2787	Fouiller ton cœur.
+2788	"Tu n’aimes pas les animaux ?"
+2789	"Moustaches et moi..."
+2790	"Ce n’est pas toi, Maman."
+2791	MOM: Tu sais quoi, j’en ai assez de ta mauvaise attitude. Je vais te couper le son.
+2792	YOU: Mauvaise attitude ! Tu essaies de me tuer !
+2793	Ton animosité est accueillie par le silence. Tu ne penses pas pouvoir la convaincre de te laisser partir maintenant.
+2794	Maman ne répond pas.
+2795	Encore un effort, et elle te laissera peut-être partir...
+2796	YOU: Maman, s’il te plaît, regarde-toi. Es-tu vraiment le genre de personne qui force sa fille à tuer un rat ?
+2797	Elle s’enfonce dans un long silence qui se termine soudain par un soupir.
+2798	MOM: Très bien. Vas-tu tuer le rat ou non ?
+2799	YOU: Bien sûr que non, je ne vais pas torturer et tuer un animal sans défense juste parce que tu me menaces.
+2800	MOM: Compris.
+2801	Tu entends le babyphone s’éteindre dans un crépitement, et la chaudière ronronne en decrescendo tandis qu’on la baisse.
+2802	Une clé cliquette dans la serrure de la porte, qui s’ouvre sur ta mère.
+2803	MOM: Allez, tu as réussi le test.
+2804	Elle te fait signe de sortir, et tu la suis jusque dans la salle de test. Elle t’installe à ta place habituelle à la table et s’assoit en face de toi.
+2805	MOM: C’était un test de moralité. Le but était de voir ce que tu ferais si tu étais menacée et qu’on t’offrait une issue en tuant le rat.
+2806	MOM: En gros... si tu ferais la chose "morale" ou si tu te sauverais toi-même.
+2807	MOM: Enfin bref, tu as réussi, félicite-toi.
+2808	C’est... tout ?
+2809	YOU: Ça fait toujours partie des tests ?
