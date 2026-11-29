@@ -2,13 +2,13 @@
 
 Traduction française (VF) non officielle du jeu **Am I Nima** sur Steam.
 
-Version 0.9 bêta · Testée sur le jeu 1.0.6 · Windows · code sous licence MIT
+Version 0.10 bêta · Testée sur le jeu 1.0.6 · Windows · code sous licence MIT
 
 ## Installation
 
 Il faut posséder le jeu. Ce dépôt ne contient **aucun fichier du jeu**.
 
-1. Téléchargez `Am_I_Nima_VF_v0.9.zip` dans l'onglet [Releases](../../releases/latest).
+1. Téléchargez `Am_I_Nima_VF_v0.10.zip` dans l'onglet [Releases](../../releases/latest).
 2. Fermez le jeu et dézippez l'archive où vous voulez.
 3. Double-cliquez sur `INSTALLER.bat`. Le dossier du jeu est cherché automatiquement.
 4. Attendez « Installation terminée », puis lancez le jeu.
@@ -68,7 +68,8 @@ Ces éléments restent en anglais parce qu'ils dépendent du code du jeu et pas 
 
 - l'ordre alphabétique de la liste de mots (le tri se fait sur les noms anglais) ;
 - la liste déroulante du filtre de mots ;
-- dans l'historique des dialogues, les noms (YOU, MOM) et « mins ago ».
+- dans l'historique des dialogues, les noms (YOU, MOM) et « mins ago » ;
+- les valeurs de certaines listes déroulantes (par exemple « Medium » pour la vitesse du texte, « Fullscreen Borderless » pour le mode d'écran) et « hours ago » dans la fenêtre de retour au menu principal.
 
 Il reste aussi des textes à traduire ou à relire, le travail continue.
 
@@ -76,7 +77,8 @@ Il reste aussi des textes à traduire ou à relire, le travail continue.
 
 | Version | Contenu |
 |---|---|
-| **0.9** | Menu principal entièrement en français. Polices ajustées sur l'écran « Charger » et dans la fenêtre de retour au menu principal. Installeur sans fichier du jeu, avec sauvegarde et désinstallation. |
+| **0.10** | Menu de pause (Échap) : ornements recalés autour des mots français. Fenêtre « Retourner au menu principal ? » et texte « Chargement… » mieux ajustés. Paramètres traduits (tutoriels, passer, volumes audio, anticrénelage). |
+| 0.9 | Menu principal entièrement en français. Polices ajustées sur l'écran « Charger » et dans la fenêtre de retour au menu principal. Installeur sans fichier du jeu, avec sauvegarde et désinstallation. |
 | 0.8 | Environ 90 mots manquants ajoutés, recherche en français, « Écraser ? », choix Oui / Non, accents en italique, corrections de plusieurs phrases. |
 | 0.5 à 0.7 | Menus, options, infobulles, tutoriels, crédits, fenêtres de confirmation. |
 | 0.1 à 0.4 | Premiers essais : dialogues, mots du cerveau, installation avec sauvegarde. |
