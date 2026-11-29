@@ -1,0 +1,67 @@
+AM I NIMA - TRADUCTION FRANÇAISE (VF) - version 0.9 bêta
+=========================================================
+
+Traduction française non officielle du jeu Am I Nima (Steam).
+Il faut posséder le jeu. Aucun fichier du jeu n'est fourni ici :
+l'installeur applique seulement des modifications sur ta propre copie.
+
+Testé avec la version 1.0.6 du jeu, sur Windows.
+
+
+INSTALLER
+---------
+1. Ferme le jeu.
+2. Dézippe ce dossier n'importe où (pas besoin de le mettre dans le jeu).
+3. Double-clique sur INSTALLER.bat.
+4. Si le dossier du jeu n'est pas trouvé tout seul, colle son chemin quand
+   c'est demandé. Dans Steam : clic droit sur Am I Nima, Gérer, Parcourir
+   les fichiers locaux, puis copie l'adresse dans la barre de l'explorateur.
+5. Attends le message "Installation terminée" et lance le jeu.
+
+Tes sauvegardes ne sont pas touchées. Commence une nouvelle partie ou charge
+une sauvegarde, les deux fonctionnent.
+
+
+DÉSINSTALLER
+------------
+Double-clique sur DESINSTALLER.bat. Les fichiers d'origine, sauvegardés à
+l'installation (fichiers .backup_vf), sont remis en place.
+Tu peux aussi faire "Vérifier l'intégrité des fichiers du jeu" dans Steam.
+
+
+SI UNE MISE À JOUR DU JEU SORT
+------------------------------
+Steam peut remplacer les fichiers modifiés, la traduction disparaît alors.
+Relance simplement INSTALLER.bat. Si le message dit que les fichiers ne
+correspondent pas à la version attendue, la mise à jour a changé le jeu :
+il faudra attendre une nouvelle version du mod.
+
+
+PROBLÈMES COURANTS
+------------------
+- "Accès refusé" ou "écriture impossible" : le jeu est encore ouvert.
+- Windows ou l'antivirus signale vfpatch.exe (dans le dossier outils) : le programme n'est pas
+  signé (je ne paie pas de certificat). Son code source est fourni sur la
+  page du projet, tu peux le lire et le compiler toi-même.
+- Le jeu reste en anglais : vérifie que l'installation a bien affiché
+  "Installation terminée", sans message d'erreur.
+
+
+CE QUI RESTE EN ANGLAIS (limites connues)
+-----------------------------------------
+- La liste déroulante des filtres de mots (All, Mental, etc.).
+- Le tri alphabétique se fait sur les mots anglais, comme dans le jeu de base.
+- Dans l'historique des dialogues, les noms (YOU, MOM) et "mins ago".
+D'autres détails peuvent m'avoir échappé, signale-les.
+
+
+COMMENT C'EST FAIT
+------------------
+J'ai utilisé Claude (l'IA d'Anthropic) pour accéder aux textes du jeu, les
+traduire et fabriquer l'installeur. Je relis et j'améliore la traduction au
+fil de mes parties, donc elle n'est pas parfaite et va évoluer. Si quelqu'un
+veut reprendre, corriger ou relire, c'est ouvert et bienvenu.
+Le projet est libre, le code et les textes sont sur la page du projet.
+
+Am I Nima est l'œuvre de ses auteurs (HO! Games). Ce projet n'est ni affilié
+ni approuvé par eux.

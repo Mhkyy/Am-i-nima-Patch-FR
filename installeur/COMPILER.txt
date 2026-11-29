@@ -1,0 +1,22 @@
+INSTALLER SANS TELECHARGER L'EXE DE LA RELEASE
+==============================================
+
+Ce dossier contient tout sauf le programme vfpatch.exe, que vous compilez
+vous-même à partir de ../src/vfpatch.c (un seul fichier C, sans dépendance).
+
+1. Compilez le programme (avec MinGW-w64 sous Windows, ou gcc ailleurs) :
+
+     x86_64-w64-mingw32-gcc -O2 -static -o vfpatch.exe ../src/vfpatch.c
+
+2. Placez le vfpatch.exe obtenu dans le dossier "outils" (à côté de vf.patch).
+
+3. Lancez INSTALLER.bat, comme dans le LISEZMOI.
+
+Sous Linux ou sur Steam Deck, pas besoin des .bat :
+
+     gcc -O2 -o vfpatch ../src/vfpatch.c
+     ./vfpatch install "<dossier du jeu>/Am I Nima_Data" outils/vf.patch
+
+vf.patch est un fichier de différences : il ne contient aucun fichier du jeu,
+seulement les changements à appliquer sur votre propre copie. vfpatch vérifie
+vos fichiers avant de les modifier et garde une sauvegarde (.backup_vf).
