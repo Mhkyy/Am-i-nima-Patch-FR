@@ -2,7 +2,7 @@
 
 Traduction française (VF) non officielle du jeu **Am I Nima** sur Steam.
 
-Version 0.9 bêta · testée sur le jeu 1.0.6 · Windows · code sous licence MIT
+Version 0.9 bêta · Testée sur le jeu 1.0.6 · Windows · code sous licence MIT
 
 ## Installation
 
