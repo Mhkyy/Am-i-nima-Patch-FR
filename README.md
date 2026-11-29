@@ -1,3 +1,82 @@
+# Am I Nima : traduction française
+
+Traduction française (VF) non officielle du jeu **Am I Nima** sur Steam.
+
+Version 0.9 bêta · testée sur le jeu 1.0.6 · Windows · code sous licence MIT
+
+## Installation
+
+Il faut posséder le jeu. Ce dépôt ne contient **aucun fichier du jeu**.
+
+1. Télécharge `Am_I_Nima_VF_v0.9.zip` dans l'onglet [Releases](../../releases/latest).
+2. Ferme le jeu et dézippe l'archive où tu veux.
+3. Lance `INSTALLER.bat`. Le dossier du jeu est cherché tout seul, sinon colle son chemin quand on te le demande.
+4. Attends « Installation terminée », puis lance le jeu.
+
+Tes sauvegardes ne sont pas touchées.
+
+- **Désinstaller** : `DESINSTALLER.bat` remet les fichiers d'origine. « Vérifier l'intégrité des fichiers » dans Steam fonctionne aussi.
+- **Après une mise à jour du jeu** : Steam peut effacer la traduction, relance simplement `INSTALLER.bat`.
+
+## Comment ça marche
+
+Le jeu n'a pas de menu de langue pour le français : le mod remplace donc l'anglais.
+
+- L'installeur **ne copie aucun fichier du jeu**. Il sauvegarde tes fichiers (`*.backup_vf`), puis applique dessus un fichier de différences, `vf.patch`.
+- Avant de toucher à quoi que ce soit, il vérifie les empreintes CRC32 de tes fichiers. Si la version du jeu ne correspond pas, il s'arrête.
+- Il modifie quatre fichiers : `data.unity3d`, `catalog.json` et deux fichiers de localisation de `Am I Nima_Data`.
+- Le programme qui fait ce travail, [`src/vfpatch.c`](src/vfpatch.c), est un seul fichier C sans dépendance, lisible en quelques minutes.
+
+### Tout vérifier ou le faire soi-même
+
+Tu n'as pas à faire confiance à l'exécutable de la release, tu peux le compiler toi-même :
+
+```bash
+# Linux / macOS
+gcc -O2 -o vfpatch src/vfpatch.c
+
+# Windows (MinGW-w64)
+x86_64-w64-mingw32-gcc -O2 -static -o vfpatch.exe src/vfpatch.c
+
+# utilisation (vf.patch se trouve dans le dossier outils du zip de la release)
+vfpatch install   "<dossier du jeu>/Am I Nima_Data" vf.patch
+vfpatch uninstall "<dossier du jeu>/Am I Nima_Data" vf.patch
+```
+
+Les textes français sont dans [`traductions/`](traductions). Les scripts de [`outils/`](outils) (Python, UnityPy, lz4, bsdiff4) lisent tes propres fichiers de jeu, y remplacent les textes et produisent `vf.patch`. Ils sont publiés tels quels, pas encore nettoyés, avec des chemins propres à ma machine. Détails dans [CONTRIBUER.md](CONTRIBUER.md).
+
+## Limites connues
+
+Ces éléments restent en anglais parce qu'ils dépendent du code du jeu et pas de ses textes :
+
+- l'ordre alphabétique de la liste de mots (le tri se fait sur les noms anglais) ;
+- la liste déroulante du filtre de mots ;
+- dans l'historique des dialogues, les noms (YOU, MOM) et « mins ago ».
+
+Il reste aussi des textes à traduire ou à relire, le travail continue.
+
+## Notes de version
+
+| Version | Contenu |
+|---|---|
+| **0.9** | Menu principal entièrement en français. Polices ajustées sur l'écran « Charger » et dans la fenêtre de retour au menu principal. Installeur sans fichier du jeu, avec sauvegarde et désinstallation. |
+| 0.8 | Environ 90 mots manquants ajoutés, recherche en français, « Écraser ? », choix Oui / Non, accents en italique, corrections de plusieurs phrases. |
+| 0.5 à 0.7 | Menus, options, infobulles, tutoriels, crédits, fenêtres de confirmation. |
+| 0.1 à 0.4 | Premiers essais : dialogues, mots du cerveau, installation avec sauvegarde. |
+
+Choix de traduction : tutoiement, personnage jouable au féminin, « Stranger » traduit par « Inconnue » partout. Une dizaine de versions de test ont précédé cette publication.
+
+## Comment la traduction a été faite
+
+J'ai utilisé **Claude** (l'IA d'Anthropic) pour accéder aux textes du jeu, rangés dans des fichiers de données, et pour les traduire. Il a aussi servi à écrire l'installeur et les scripts de ce dépôt.
+
+Je relis et j'améliore la traduction au fil de mes parties, elle n'est donc pas parfaite. **Si quelqu'un veut reprendre, relire ou corriger, c'est ouvert et bienvenu** : voir [CONTRIBUER.md](CONTRIBUER.md).
+
+## Licence
+
+- Le code (`src/`, `outils/`) est sous licence MIT.
+- Les textes français sont publiés pour un usage personnel avec une copie légale du jeu.
+- *Am I Nima* appartient à ses auteurs (HO! Games). Ce projet n'est ni affilié ni approuvé par eux. S'ils souhaitent que le dépôt soit retiré, il le sera.
 <h1 align="center">Am I Nima : traduction française</h1>
 
 <p align="center">
