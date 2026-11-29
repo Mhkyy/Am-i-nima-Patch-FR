@@ -33,21 +33,32 @@ Le jeu n'a pas de menu de langue pour le français : le mod remplace donc l'angl
 - Il modifie quatre fichiers : `data.unity3d`, `catalog.json` et deux fichiers de localisation de `Am I Nima_Data`.
 - Le programme qui fait ce travail, [`src/vfpatch.c`](src/vfpatch.c), est un seul fichier C sans dépendance, lisible en quelques minutes.
 
-### Compiler soi-même
+### Sans télécharger le zip ni l'exe
 
-Si vous préférez ne pas télécharger un `.exe` fourni par quelqu'un d'autre, vous pouvez le compiler vous-même à partir du code source :
+Si vous préférez ne rien télécharger de précompilé, tout peut se faire à partir de ce dépôt :
+
+1. Téléchargez le dépôt : bouton vert **Code**, puis **Download ZIP** (ou `git clone`).
+2. Lisez, puis compilez vous-même le programme à partir de [`src/vfpatch.c`](src/vfpatch.c). Sous Windows, il faut un compilateur comme MinGW-w64 (par exemple via MSYS2) :
 
 ```bash
-# Linux / macOS
-gcc -O2 -o vfpatch src/vfpatch.c
-
 # Windows (MinGW-w64)
 x86_64-w64-mingw32-gcc -O2 -static -o vfpatch.exe src/vfpatch.c
 
-# utilisation (vf.patch se trouve dans le dossier outils du zip de la release)
-vfpatch install   "<dossier du jeu>/Am I Nima_Data" vf.patch
-vfpatch uninstall "<dossier du jeu>/Am I Nima_Data" vf.patch
+# Linux / macOS
+gcc -O2 -o vfpatch src/vfpatch.c
 ```
+
+3. Placez le `vfpatch.exe` obtenu dans le dossier [`installeur/outils/`](installeur/outils), à côté de `vf.patch`.
+4. Lancez `installeur/INSTALLER.bat` : il fonctionne exactement comme celui du zip de la release.
+
+Sous Linux ou sur Steam Deck, pas besoin des `.bat` :
+
+```bash
+./vfpatch install   "<dossier du jeu>/Am I Nima_Data" installeur/outils/vf.patch
+./vfpatch uninstall "<dossier du jeu>/Am I Nima_Data" installeur/outils/vf.patch
+```
+
+`vf.patch` est un fichier de différences : il ne contient aucun fichier du jeu, seulement les changements à appliquer sur votre propre copie. Plus de détails dans [`installeur/COMPILER.txt`](installeur/COMPILER.txt).
 
 Les textes français sont dans [`traductions/`](traductions). Les scripts de [`outils/`](outils) (Python, UnityPy, lz4, bsdiff4) lisent vos propres fichiers de jeu, y remplacent les textes et produisent `vf.patch`. Ils sont publiés tels quels, pas encore nettoyés, avec des chemins propres à ma machine.
 
