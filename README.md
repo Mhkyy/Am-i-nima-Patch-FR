@@ -2,13 +2,13 @@
 
 Traduction française (VF) non officielle du jeu **Am I Nima** sur Steam.
 
-Version 0.11 bêta · Pour le jeu 1.0.8 · Windows · code sous licence MIT
+Version 0.12 bêta · Pour le jeu 1.0.8 · Windows · code sous licence MIT
 
 ## Installation
 
 Il faut posséder le jeu. Ce dépôt ne contient **aucun fichier du jeu**.
 
-1. Téléchargez `Am_I_Nima_VF_v0.11.zip` dans l'onglet [Releases](../../releases/latest).
+1. Téléchargez `Am_I_Nima_VF_v0.12.zip` dans l'onglet [Releases](../../releases/latest).
 2. Fermez le jeu et dézippez l'archive où vous voulez.
 3. Double-cliquez sur `INSTALLER.bat`. Le dossier du jeu est cherché automatiquement.
 4. Attendez « Installation terminée », puis lancez le jeu.
@@ -75,11 +75,27 @@ Ces éléments restent en anglais parce qu'ils dépendent du code du jeu et pas 
 
 Il reste aussi des textes à traduire ou à relire, le travail continue.
 
+### Bug connu du jeu (pas de la traduction)
+
+<details>
+<summary><b>⚠️⚠️⚠️ SPOILER ALERT ⚠️⚠️⚠️ — cliquez ici seulement si vous avez déjà joué : un bug d'affichage lié à l'histoire</b></summary>
+
+<br>
+
+Lorsqu'on **réinitialise une boucle** pendant l'histoire, l'écran peut rester noir : on voit les mots à gauche, les dialogues en bas et les icônes en haut, mais ni l'image au centre ni le cerveau à droite. La scène d'introduction (avec la mère au fond de la pièce) ne s'affiche alors pas.
+
+**Ce n'est pas causé par la traduction** : le même problème a été constaté avec le fichier principal du jeu d'origine, sans le patch.
+
+**Contournement** : sauvegarder, puis recharger la sauvegarde. La scène s'affiche alors normalement.
+
+</details>
+
 ## Notes de version
 
 | Version | Contenu |
 |---|---|
-| **0.11** | Mise à jour pour le jeu 1.0.8 : les textes corrigés par les développeurs sont de nouveau traduits. Quelques mots du cerveau qui restaient en anglais sont traduits (Loyauté, Vide, Serrure…). Testée seulement au lancement et sur quelques écrans, pas entièrement. |
+| **0.12** | Six choix de dialogue restés en anglais sont traduits (par exemple « Look at the spike » devient « Regarder le pic. »). Les choix « Yes / No » de certains dialogues sont traduits en « Oui / Non ». Le bouton « Passer » des dialogues ne passe plus à la ligne. Testée sur une première partie jouée en entier, pas encore sur toutes les fins. |
+| 0.11 | Mise à jour pour le jeu 1.0.8 : les textes corrigés par les développeurs sont de nouveau traduits. Quelques mots du cerveau qui restaient en anglais sont traduits (Loyauté, Vide, Serrure…). Testée seulement au lancement et sur quelques écrans. |
 | 0.10 | Menu de pause (Échap) : ornements recalés autour des mots français. Fenêtre « Retourner au menu principal ? » et texte « Chargement… » mieux ajustés. Paramètres traduits (tutoriels, passer, volumes audio, anticrénelage). |
 | 0.9 | Menu principal entièrement en français. Polices ajustées sur l'écran « Charger » et dans la fenêtre de retour au menu principal. Installeur sans fichier du jeu, avec sauvegarde et désinstallation. |
 | 0.8 | Environ 90 mots manquants ajoutés, recherche en français, « Écraser ? », choix Oui / Non, accents en italique, corrections de plusieurs phrases. |
